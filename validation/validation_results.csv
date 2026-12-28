@@ -1,0 +1,4 @@
+﻿test_case,expected_result,observed_result,status,evidence
+Overall KPI Validation,"483 transactions; 39 returns; net sales Rs. 699180; gross profit Rs. 244662.88; gross margin 34.99%; return rate 8.07%","483 transactions; 39 returns; net sales Rs. 699180; gross profit Rs. 244662.88; gross margin 34.99%; return rate 8.07%",PASS,evidence/validation_console_output.txt
+Category Profitability Validation,"Office margin 33.91%; Electronics return rate 10.08%; Home margin 36.02%","Office margin 33.91%; Electronics return rate 10.08%; Home margin 36.02%",PASS,evidence/validation_console_output.txt
+Impact Calculation Validation,"Office Rs. 1724.20; Electronics Rs. 1426.56; South Rs. 1424.00","Office Rs. 1724.20; Electronics Rs. 1426.56; South Rs. 1424.00",PASS,evidence/validation_console_output.txt

@@ -1,0 +1,43 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261228142154
+Username: DESKTOP-2H275E1\Dell
+RunAs User: DESKTOP-2H275E1\Dell
+Configuration Name: 
+Machine: DESKTOP-2H275E1 (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\Dell\AppData\Local\Programs\Microsoft VS Code\5333c1dd67\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+Process ID: 5608
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is .\evidence\validation_console_output.txt
+TEST 1 - OVERALL KPI VALIDATION
+metric,value
+Total Transactions,483.0
+Returned Transactions,39.0
+Non-Returned Transactions,444.0
+Net Sales,699180.0
+Total Cost,454517.12
+Gross Profit,244662.88
+Gross Margin %,34.99
+Return Rate %,8.07
+
+TEST 2 - CATEGORY PROFITABILITY VALIDATION
+category,total_transactions,returned_transactions,net_sales,total_cost,gross_profit,gross_margin_pct,return_rate_pct
+Accessories,113,11,155730.0,102278.34,53451.66,34.32,9.73
+Electronics,129,13,180580.0,116440.01,64139.99,35.52,10.08
+Home,125,8,190450.0,121843.82,68606.18,36.02,6.4
+Office,116,7,172420.0,113954.95,58465.05,33.91,6.03
+
+TEST 3 - IMPACT CALCULATION VALIDATION
+
+**********************
+Windows PowerShell transcript end
+End time: 20261228142154
+**********************
